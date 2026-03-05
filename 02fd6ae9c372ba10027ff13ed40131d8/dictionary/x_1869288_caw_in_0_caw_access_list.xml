@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="c89faaadc372ba10027ff13ed40131f5" label="CAW Access List" max_length="40" name="x_1869288_caw_in_0_caw_access_list" type="collection">
+        <element attributes="edge_encryption_enabled=true,no_text_index=true" label="u_caw_id" max_length="40" name="u_caw_id" type="string"/>
+        <element default="true" label="u_active" max_length="255" name="u_active" type="boolean"/>
+        <element label="u_caw_name" max_length="40" name="u_caw_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true,no_text_index=false" display="true" label="u_alias_name" max_length="40" name="u_alias_name" type="string" use_dependent_field="true"/>
+    </element>
+</database>

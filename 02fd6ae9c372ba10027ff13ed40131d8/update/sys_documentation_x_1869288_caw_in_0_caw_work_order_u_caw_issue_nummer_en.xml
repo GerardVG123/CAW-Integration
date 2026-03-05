@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="u_caw_issue_nummer" label="CAW Issuenummer" language="en" table="x_1869288_caw_in_0_caw_work_order">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>u_caw_issue_nummer</element>
+            <help/>
+            <hint/>
+            <label>CAW Issuenummer</label>
+            <language>en</language>
+            <name>x_1869288_caw_in_0_caw_work_order</name>
+            <plural/>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-08 20:24:15</sys_created_on>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_name>CAW Issuenummer</sys_name>
+            <sys_package display_value="CAW Integration" source="x_1869288_caw_in_0">02fd6ae9c372ba10027ff13ed40131d8</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="CAW Integration">02fd6ae9c372ba10027ff13ed40131d8</sys_scope>
+            <sys_update_name>sys_documentation_x_1869288_caw_in_0_caw_work_order_u_caw_issue_nummer_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-08 20:24:15</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="6afd5b3ec3323650027ff13ed401313e" label="CAW Work Order" max_length="40" name="x_1869288_caw_in_0_caw_work_order" type="collection">
+        <element label="Geldig tot" mandatory="true" max_length="40" name="u_access_valid_until" type="glide_date"/>
+        <element label="CAW Issuenummer" max_length="40" name="u_caw_issue_nummer" type="string"/>
+        <element label="Referentie nummer" max_length="40" name="number" type="string"/>
+        <element label="Geldig vanaf" mandatory="true" max_length="40" name="u_access_valid_from" type="glide_date"/>
+        <element attributes="no_sort=true,ref_ac_columns=u_alias_name,u_caw_name,ref_ac_display_value=true,slushbucket_ref_no_expand=true" display="true" label="Toegangslijst(en)" mandatory="true" max_length="1024" name="u_access_lists" reference="x_1869288_caw_in_0_caw_access_list" reference_qual="javascript(u_active=true)" reference_qual_condition="javascript(u_active=true)" type="glide_list"/>
+        <element label="Last Error" max_length="40" name="u_last_error" type="string"/>
+    </element>
+</database>
