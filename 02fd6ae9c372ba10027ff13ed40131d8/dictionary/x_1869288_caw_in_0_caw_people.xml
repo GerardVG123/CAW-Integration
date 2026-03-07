@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="ae056124c3637610027ff13ed40131e9" label="CAW_PEOPLE" max_length="40" name="x_1869288_caw_in_0_caw_people" type="collection">
+        <element label="Person name" max_length="40" name="person_name" type="string_full_utf8"/>
+        <element label="E-mail" max_length="40" name="e_mail" type="string"/>
+        <element label="Person Id" max_length="40" name="person_id" type="integer"/>
+        <element label="KeyID" max_length="40" name="keyid" type="string"/>
+        <element label="Updates" max_length="40" name="updates" type="integer"/>
+        <element label="Middle name" max_length="40" name="middle_name" type="string"/>
+        <element label="Last name" max_length="40" name="last_name" type="string"/>
+        <element label="First name" max_length="40" name="first_name" type="string"/>
+        <element label="Created" max_length="40" name="created" type="glide_date_time"/>
+    </element>
+</database>
